@@ -1,20 +1,42 @@
-<!-- <img style="border= 1px; border-radius= 50%" align="right" height="225" src="https://github.com/VitoriaMoraisRM/VitoriaMoraisRM/assets/84153149/8472fa5d-4eb9-4900-8389-788721d6f445"> -->
+<div align="center">
 
-### Olá!! Eu sou a Vitória Morais👋
+# Vitória Morais
+**Analista de Qualidade de Software (QA)**
 
-- 🎓 Formada em Análise e Desenvolvimento de Sistemas.
-- 👩‍🎓 MBA Gerenciamento de Projetos na FGV.
-- 💻 Quality Assurance Analyst - QA.
-- 📫 Como chegar até mim: vitoriamoraisrodriguesm@gmail.com.
-
-### Connect with me
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=fuchsia&color=FFF)](https://www.linkedin.com/in/vitoriamoraisrm/)
-
-##
-
-<div style="display: inline_block"><br>
-  <img align="center" alt="Robot" height="35" src="https://media.licdn.com/dms/image/v2/C4E12AQGYsTZ9MT86qg/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1600064945770?e=1772668800&v=beta&t=04TKmPl1fvHwtV56NDeriBOo_WDCpTeWpb2fnCellyg">
-  <img align="center" alt="Cypress" height="35" src="https://blog.nashtechglobal.com/wp-content/uploads/2023/09/cypress_logo_social-1024x536.png">
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-ec4899?style=for-the-badge&logo=vercel&logoColor=white)](https://vitoriamorais-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-27272a?style=for-the-badge&logo=linkedin&logoColor=f472b6)](https://www.linkedin.com/in/vitoriamoraisrm)
+[![E-mail](https://img.shields.io/badge/E--mail-18181b?style=for-the-badge&logo=gmail&logoColor=f472b6)](mailto:vitoriamoraisrodriguesm@gmail.com)
 
 </div>
+
+---
+
+### Sobre mim
+
+Analista de Qualidade de Software com **4 anos de experiência** em um sistema corporativo de grande porte (ecossistema IoT e Telecomunicações). Atuo em times ágeis com foco em regras de negócio, testes manuais e exploratórios, testes de API, automação de testes e acompanhamento de entregas.
+
+- **Graduação:** Tecnóloga em Análise e Desenvolvimento de Sistemas (UNIFAMETRO)
+- **Pós-graduação:** MBA em Gerenciamento de Projetos (FGV)
+- **Foco:** Quality Assurance, Testes e Análise de Requisitos / Produto
+
+---
+
+### Desafios e aprendizados na prática
+
+- **Estabilidade em execuções paralelas:** Implementação de geração dinâmica de labels RANDOM geradas aleatóriamente em tempo de execução para evitar conflitos de duplicidade quando múltiplos módulos rodavam juntos na pipeline.
+- **Redução de falsos positivos em APIs:** Validação além do código de retorno HTTP (`200 OK`), conferindo estrutura e conteúdo do payload JSON e regras de negócio para evitar que respostas vazias ou incorretas passassem sem serem notadas.
+- **Evolução na automação:** Experiência sólida com **Robot Framework** e atuação na migração da automação do projeto para **Cypress** com foco em organização e manutenção.
+
+---
+
+### Ferramentas e práticas do dia a dia
+
+![Robot Framework](https://img.shields.io/badge/Robot%20Framework-18181b?style=flat-square&logo=robot-framework&logoColor=f472b6)
+![Postman](https://img.shields.io/badge/Postman-18181b?style=flat-square&logo=postman&logoColor=ec4899)
+![Insomnia](https://img.shields.io/badge/Insomnia-18181b?style=flat-square&logo=insomnia&logoColor=f472b6)
+![Swagger](https://img.shields.io/badge/Swagger-18181b?style=flat-square&logo=swagger&logoColor=ec4899)
+![Jira](https://img.shields.io/badge/Jira-18181b?style=flat-square&logo=jira&logoColor=f472b6)
+![TestLink](https://img.shields.io/badge/TestLink-27272a?style=flat-square&logoColor=f472b6)
+![Figma](https://img.shields.io/badge/Figma-18181b?style=flat-square&logo=figma&logoColor=ec4899)
+![Git](https://img.shields.io/badge/Git-18181b?style=flat-square&logo=git&logoColor=f472b6)
+![AWS](https://img.shields.io/badge/AWS-18181b?style=flat-square&logo=amazon-aws&logoColor=f472b6)
